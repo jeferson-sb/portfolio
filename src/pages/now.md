@@ -11,11 +11,11 @@ meta:
 
 <article class="article">
 
-<time class="time">AUG 2026</time>
+<time class="time">NOV 2026</time>
 
 # Current Status
 
-I'm currently reading: <em>Designing Data-Intensive Applications</em> by Martin Kleppmann.
+I'm currently reading: <em>Mastery</em> by Robert Greene.
 
 If you have suggestions or wish me to write about any other topic, [feel free to submit here](https://forms.gle/ftUPgfqW7ghzQgTY9).
 
@@ -24,9 +24,8 @@ I'm not really active in social media, but if you want to get in touch:
 🌍 Socials:
 
 - Bluesky: [@jeferson-brito.bsky.social](https://bsky.app/profile/jeferson-brito.bsky.social)
-- Mastodon: [@jeferson_brito](https://mastodon.social/@jeferson_brito)
 
-I am watching Witch Hat Atelier and playing Nier Replicant.
+I am watching Baki Hanma and playing Phantom Blade Zero.
 
 ## Tools I use
 
@@ -53,7 +52,7 @@ I am watching Witch Hat Atelier and playing Nier Replicant.
   </div>
   <div class="tool">
     <dt>Code editor</dt>
-    <dd><a href="https://neovim.io">Neovim</a>, <a href="https://code.visualstudio.com">VS Code</a></dd>
+    <dd><a href="https://neovim.io">Neovim</a>, <a href="https://zed.dev/">Zed</a></dd>
   </div>
   <div class="tool">
     <dt>Code AI assistant</dt>
