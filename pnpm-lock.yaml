@@ -76,8 +76,8 @@ importers:
         specifier: ^16.26.1
         version: 16.26.1(supports-color@7.2.0)
       stylelint-config-recommended-vue:
-        specifier: ^1.6.1
-        version: 1.6.1(stylelint@16.26.1(supports-color@7.2.0))
+        specifier: ^2.0.0
+        version: 2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint@16.26.1(supports-color@7.2.0)))(stylelint-config-recommended@16.0.0(stylelint@16.26.1(supports-color@7.2.0)))(stylelint@16.26.1(supports-color@7.2.0))
       stylelint-config-standard:
         specifier: ^38.0.0
         version: 38.0.0(stylelint@16.26.1(supports-color@7.2.0))
@@ -2849,6 +2849,9 @@ packages:
   htmlparser2@10.1.0:
     resolution: {integrity: sha512-VTZkM9GWRAtEpveh7MSF6SjjrpNVNNVJfFup7xTY3UpFtm67foy9HDVXneLtFVt4pMz5kZtgNcvCniNFb1hlEQ==}
 
+  htmlparser2@9.1.0:
+    resolution: {integrity: sha512-5zfg6mHUoaer/97TxnGpxmbR7zJtPwIYFMZ/H5ucTlPZhKvtum05yiPK3Mgai3a0DyVxv7qYqoweaEd2nrYQzQ==}
+
   http-parser-js@0.5.10:
     resolution: {integrity: sha512-Pysuw9XpUq5dVc/2SMHpuTY01RFl8fttgcyunjL7eEMhGM3cI4eOmiCycJDVCo/7O7ClfQD3SaI6ftDzqOXYMA==}
 
@@ -3544,6 +3547,12 @@ packages:
     peerDependencies:
       postcss: ^8.4
 
+  postcss-html@2.0.1:
+    resolution: {integrity: sha512-FqutI3u6D7j28ZgviEFjGCbId174THaVxFAMe/yd6Y/+BSQidYYh2nRCxFk8btwEV64f3TvfNz7ureGnkzqtmA==}
+    engines: {node: ^22.12 || >=24}
+    peerDependencies:
+      postcss: ^8.5.0
+
   postcss-image-set-function@8.0.2:
     resolution: {integrity: sha512-tlV1b1yhLtPDIN0tQnBB6mvYCwpI0LFfoTXhoC1S8ZeyDMJyIaV3zzk5bDXUXLnChqAFS10s2ZYmtmltyRrevQ==}
     engines: {node: '>=20.19.0'}
@@ -3952,24 +3961,24 @@ packages:
       postcss-html: ^2.0.0
       stylelint: '>=16.0.0'
 
-  stylelint-config-recommended-vue@1.6.1:
-    resolution: {integrity: sha512-lLW7hTIMBiTfjenGuDq2kyHA6fBWd/+Df7MO4/AWOxiFeXP9clbpKgg27kHfwA3H7UNMGC7aeP3mNlZB5LMmEQ==}
-    engines: {node: ^12 || >=14}
+  stylelint-config-recommended-vue@2.0.0:
+    resolution: {integrity: sha512-SrGBfxgX+CmxRoFOl6HHhfKrp+6YvGnuiHj/N+/deI310eGNhix8aZOtPHG+OeqB6+5Si5BbjsZiC+kULUO1DQ==}
+    engines: {node: ^22.12 || >=24}
     peerDependencies:
-      postcss-html: ^1.0.0
-      stylelint: '>=14.0.0'
+      postcss-html: ^2.0.0
+      stylelint: '>=16.0.0'
+      stylelint-config-html: '>=2.0.0'
+      stylelint-config-recommended: '>=14.0.0'
+      stylelint-config-recommended-scss: '>=14.0.0'
+    peerDependenciesMeta:
+      stylelint-config-recommended-scss:
+        optional: true
 
   stylelint-config-recommended@16.0.0:
     resolution: {integrity: sha512-4RSmPjQegF34wNcK1e1O3Uz91HN8P1aFdFzio90wNK9mjgAI19u5vsU868cVZboKzCaa5XbpvtTzAAGQAxpcXA==}
     engines: {node: '>=18.12.0'}
     peerDependencies:
       stylelint: ^16.16.0
-
-  stylelint-config-recommended@19.1.0:
-    resolution: {integrity: sha512-DurXBzvz2cmVX2rM1JMDCbPIq+MRKhIPY743lFk1DjUoyx7giLfN+HR8Hilw+kE2nE5blaXhVf66edvQGnLdwA==}
-    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
-    peerDependencies:
-      stylelint: ^18.0.0
 
   stylelint-config-standard@38.0.0:
     resolution: {integrity: sha512-uj3JIX+dpFseqd/DJx8Gy3PcRAJhlEZ2IrlFOc4LUxBX/PNMEQ198x7LCOE2Q5oT9Vw8nyc4CIL78xSqPr6iag==}
@@ -7646,6 +7655,13 @@ snapshots:
       domutils: 3.2.2
       entities: 7.0.1
 
+  htmlparser2@9.1.0:
+    dependencies:
+      domelementtype: 2.3.0
+      domhandler: 5.0.3
+      domutils: 3.2.2
+      entities: 4.5.0
+
   http-parser-js@0.5.10: {}
 
   http-proxy-agent@7.0.2(supports-color@7.2.0):
@@ -8330,6 +8346,13 @@ snapshots:
     dependencies:
       postcss: 8.5.32
 
+  postcss-html@2.0.1(postcss@8.5.32):
+    dependencies:
+      htmlparser2: 9.1.0
+      js-tokens: 9.0.1
+      postcss: 8.5.32
+      postcss-safe-parser: 7.1.0(postcss@8.5.32)
+
   postcss-image-set-function@8.0.2(postcss@8.5.32):
     dependencies:
       '@csstools/utilities': 3.0.0(postcss@8.5.32)
@@ -8862,22 +8885,20 @@ snapshots:
     dependencies:
       js-tokens: 9.0.1
 
-  stylelint-config-html@2.0.0(stylelint@16.26.1(supports-color@7.2.0)):
+  stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint@16.26.1(supports-color@7.2.0)):
     dependencies:
+      postcss-html: 2.0.1(postcss@8.5.32)
       stylelint: 16.26.1(supports-color@7.2.0)
 
-  stylelint-config-recommended-vue@1.6.1(stylelint@16.26.1(supports-color@7.2.0)):
+  stylelint-config-recommended-vue@2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint@16.26.1(supports-color@7.2.0)))(stylelint-config-recommended@16.0.0(stylelint@16.26.1(supports-color@7.2.0)))(stylelint@16.26.1(supports-color@7.2.0)):
     dependencies:
+      postcss-html: 2.0.1(postcss@8.5.32)
       semver: 7.8.6
       stylelint: 16.26.1(supports-color@7.2.0)
-      stylelint-config-html: 2.0.0(stylelint@16.26.1(supports-color@7.2.0))
-      stylelint-config-recommended: 19.1.0(stylelint@16.26.1(supports-color@7.2.0))
+      stylelint-config-html: 2.0.0(postcss-html@2.0.1(postcss@8.5.32))(stylelint@16.26.1(supports-color@7.2.0))
+      stylelint-config-recommended: 16.0.0(stylelint@16.26.1(supports-color@7.2.0))
 
   stylelint-config-recommended@16.0.0(stylelint@16.26.1(supports-color@7.2.0)):
-    dependencies:
-      stylelint: 16.26.1(supports-color@7.2.0)
-
-  stylelint-config-recommended@19.1.0(stylelint@16.26.1(supports-color@7.2.0)):
     dependencies:
       stylelint: 16.26.1(supports-color@7.2.0)
 
